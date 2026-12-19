@@ -2,7 +2,7 @@
 
 # QuestMaster Pro
 
-[Brand assets and repository rename guide](BRANDING.md)
+[Installation](INSTALLATION.md) · [Client compatibility](PATCH_SUPPORT.md) · [Lua checks](https://github.com/HenricHuntsman/QuestMaster-Pro/actions/workflows/luacheck.yml)
 
 QuestMaster Pro is an open-source World of Warcraft questing and guide addon. The project is under active development and currently focuses on safe startup, patch compatibility, guide infrastructure, navigation, and testable UI behavior.
 
@@ -28,6 +28,8 @@ The TOC metadata currently covers Retail Midnight 12.0.7 and the active Classic 
 4. Enable **QuestMaster Pro** at character selection.
 
 See [INSTALLATION.md](INSTALLATION.md) for client-specific paths and troubleshooting.
+
+For artwork and repository migration details, see the [branding guide](BRANDING.md).
 
 ## Commands
 

@@ -3,9 +3,9 @@
 ## Identity
 
 - **Product / addon name:** QuestMaster Pro
-- **Current maintained repository:** https://github.com/SpidermanTotro/QuestMaster-Pro
+- **Current maintained repository:** https://github.com/HenricHuntsman/QuestMaster-Pro
 - **Previous repository address:** `SpidermanTotro/azeroth-pilot-reloaded-Pro-`
-- **Not in scope:** `SpidermanTotro/QuestMasterPro` archival/recovery repository; `SpidermanTotro/azeroth-pilot-reloaded` legacy fork; the upstream Azeroth Pilot Reloaded project.
+- **Not in scope:** `HenricHuntsman/QuestMasterPro` archival/recovery repository; `HenricHuntsman/azeroth-pilot-reloaded` legacy fork; the upstream Azeroth Pilot Reloaded project.
 
 ## Logo
 
@@ -19,9 +19,9 @@ The SVG assets are for GitHub and web use. **Do not change `## IconTexture` to a
 
 ## Repository rename — already completed
 
-The maintained GitHub repository is now `SpidermanTotro/QuestMaster-Pro`; do **not** rename it again. Check that older links redirect before relying on them, and gradually update stale `X-Website`, release metadata, CI links and local clones to this canonical URL.
+The maintained GitHub repository is now `HenricHuntsman/QuestMaster-Pro`; do **not** rename it again. Check that older links redirect before relying on them, and gradually update stale `X-Website`, release metadata, CI links and local clones to this canonical URL.
 
-For existing local clones, use `git remote set-url origin https://github.com/SpidermanTotro/QuestMaster-Pro.git`, then verify with `git remote -v`. This does not rename the installed WoW addon folder or modify compatibility identifiers.
+For existing local clones, use `git remote set-url origin https://github.com/HenricHuntsman/QuestMaster-Pro.git`, then verify with `git remote -v`. This does not rename the installed WoW addon folder or modify compatibility identifiers.
 
 ## Compatibility rules
 

@@ -58,4 +58,4 @@ Open a GitHub issue and include:
 - Reproduction steps
 - Full Lua error text
 
-Repository: https://github.com/SpidermanTotro/azeroth-pilot-reloaded-Pro-
+Repository: https://github.com/HenricHuntsman/QuestMaster-Pro
